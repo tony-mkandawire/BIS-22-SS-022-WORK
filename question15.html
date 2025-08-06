@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3 id="one">Sample text</h3>
+    <p id="two">Another sample text</p>
+    <script>
+        setTimeout(()=>{
+            let heading = document.getElementById("one");
+            heading.innerText = "This is the updated text";
+            heading.style.fontSize = "30px";
+           let paragraph = document.getElementById("two");
+           paragraph.innerText = "This text has also been updated";
+           paragraph.style.color = "blue";
+        },2000)
+    </script>
+</body>
+</html>
