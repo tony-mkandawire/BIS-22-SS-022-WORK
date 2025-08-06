@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        finalPrice=0;
+        function Discount(price, customerType, isHolday){
+            if(price < 5000){
+                console.log(`your price is ${finalPrice} with no discount`);
+            }else if(price > 5000 && customerType == "Regular" && typeof customerType == "string" ){
+             finalPrice = price -(price*0.05);
+             return finalPrice;
+            }else if(price > 5000 && customerType == "Member" && typeof customerType == "string" ){
+             finalPrice = price -(price*0.1);
+             return finalPrice;
+        }else if(price > 5000 && customerType == "VIP" && typeof customerType == "string" && isHolday == true ){
+             finalPrice = price -((price*0.2)+(price*0.05));
+             return finalPrice;
+        }
+    }
+console.log(Discount(6000,"VIP",true));
+    </script>
+</body>
+</html>
