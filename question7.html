@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function greet(Language){
+            if(typeof Language == "string"){
+            if(Language=="English"){
+                console.log("How are you?");
+            }else if(Language=="CHichewa"){
+                console.log("Muli bwanji?");
+            }else if(Language=="Tumbuka"){
+                console.log("Muli wuli?");
+            }else if(Language=="yao"){
+                console.log("Muli uli?")
+            }
+        }else{
+            console.log("invalid input");
+        }
+
+    }
+   console.log(greet("English"));
+
+    function greeting(lang){
+            if (typeof lang === "string") {
+                switch(lang){
+                    case "english":
+                        console.log("how are you?");
+                        break;
+                    case "chichewa":
+                        console.log("muli bwanji?");
+                        break;
+                    case "yao":
+                        console.log("muli uli");
+                        break;
+                        case "Tumbuka":
+                        console.log("Muli Wuli?");
+                        break;
+                    default:
+                        console.log("How are you?");
+                }
+            } else {
+                console.log("Invalid input");
+            }
+        }
+        console.log(greeting("chichewa"));
+
+    </script>
+</body>
+</html>
