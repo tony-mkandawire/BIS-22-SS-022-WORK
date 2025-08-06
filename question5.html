@@ -19,6 +19,27 @@
         console.log(TrafficLight("red"));
         console.log(TrafficLight("Orange"));
         console.log(TrafficLight("green"));
+
+        function TrafficLights(b){
+            if (typeof b === "string") {
+                switch(b){
+                    case "red":
+                        console.log("stop");
+                        break;
+                    case "orange":
+                        console.log("Get ready");
+                        break;
+                    case "green":
+                        console.log("go");
+                        break;
+                    default:
+                        console.log("No light");
+                }
+            } else {
+                console.log("Invalid input");
+            }
+        }
+        console.log(TrafficLights("green"));
     </script>
 </body>
 </html>
